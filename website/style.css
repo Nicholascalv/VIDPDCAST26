@@ -1,0 +1,141 @@
+body{
+ 
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: sans-serif;   
+}
+
+.wrapper{
+    display:flex;
+    Flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    background-color:blue;
+}
+
+
+.headwrapper{
+/*     border: solid red; */
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    max-width:30vw;
+    min-height:30vh; 
+}
+
+h1{
+    color:yellow;
+    font-size: clamp(3rem, 50vw, 8vw);
+    line-height:90%;
+  
+    
+}
+
+.videowrapper{
+/*     border:solid red; */
+    width:90vw;
+    max-width:100%;
+}
+
+video{
+    width:100%;
+    border-radius: 1.5rem;
+}
+
+.txtcard{
+/*     border:solid yellow; */
+    max-width:600px;
+    margin:4rem 2rem 4rem 2rem;
+    
+}
+
+.txtcard2{
+/*     border:solid yellow; */
+    max-width:600px;
+    margin:4rem 2rem 4rem 2rem;    
+}
+
+
+.verticalVideo{
+    display:flex;
+    justify-content:center;
+    flex-wrap: wrap;     
+}
+
+.txtcard3{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    max-width:40% 
+}
+
+.Todo{
+    min-width:250px;
+}
+
+p{
+    font-size:1.5rem;
+    font-style: italic;
+}
+
+.digidigi{
+    margin: 3rem auto 3rem auto;
+}
+
+
+
+.txtcard3{
+    padding:2rem;
+}
+
+.square {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 5rem;
+    gap:1rem; 
+}
+
+h2{
+   font-size:2rem;
+    color:yellow;
+    
+}
+.recommendations{
+    display: flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    
+   
+    max-width:450px;
+    margin-bottom: 4rem;
+    margin-left:2rem;
+    margin-right:1rem;
+    min-height:30vh;
+}   
+
+li {
+    font-size:1.1rem;
+    margin-bottom:1rem; 
+    padding-right:2rem;
+    min-width:90px;
+}
+
+ footer{
+    min-height:90vh;
+    display:flex;
+     flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.contacts{
+   
+    text-align:center;
+    font-size:1rem;
+    color:yellow;
+}
+
+
